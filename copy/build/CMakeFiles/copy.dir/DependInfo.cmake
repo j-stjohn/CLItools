@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/jacob/.ghp/ACTIVE/CLItools/copy/src/error.c" "CMakeFiles/copy.dir/src/error.c.o" "gcc" "CMakeFiles/copy.dir/src/error.c.o.d"
   "/home/jacob/.ghp/ACTIVE/CLItools/copy/src/main.c" "CMakeFiles/copy.dir/src/main.c.o" "gcc" "CMakeFiles/copy.dir/src/main.c.o.d"
   "" "copy" "gcc" "CMakeFiles/copy.dir/link.d"
   )

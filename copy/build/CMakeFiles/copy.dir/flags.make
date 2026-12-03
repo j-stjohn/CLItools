@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = 
+C_INCLUDES = -I/home/jacob/.ghp/ACTIVE/CLItools/copy/includes
 
 C_FLAGS = 
 

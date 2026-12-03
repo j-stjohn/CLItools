@@ -1,3 +1,7 @@
 /home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/copy.dir
 /home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/edit_cache.dir
 /home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/rebuild_cache.dir
+/home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/list_install_components.dir
+/home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/install.dir
+/home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/install/local.dir
+/home/jacob/.ghp/ACTIVE/CLItools/copy/build/CMakeFiles/install/strip.dir
