@@ -1,1 +1,1 @@
-/home/jacob/.local/bin/copy
+/usr/local/bin/copy

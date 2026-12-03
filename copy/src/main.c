@@ -40,6 +40,14 @@ void writeToFile(char* input, char* output) {
 			fclose(destination);
 			printf("%s", sendError(3));
 		}
+		
+		// writing the files
+		char c;
+		for (; (c = fgetc(source)) != EOF; ) {
+			fputc(c, destination);
+		}
+		fclose(source);
+		fclose(destination);
 }
 
 

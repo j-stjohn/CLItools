@@ -1,0 +1,16 @@
+Requirements:
+CMake Version: 	3.20+
+gcc Version:	16.2.1+
+Linux:		RedHat 16.2.1-3 or Debian 13.8.0 Currently Tested
+
+To install type into the terminal
+
+cmake -S . -B build
+cmake --build build
+cmake --install build (Currently only locally installed)
+
+To make the install global
+sudo cmake --install build
+
+
+
