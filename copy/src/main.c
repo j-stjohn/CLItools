@@ -10,6 +10,20 @@
  * 3. OUTPUT_ERROR: This means there is an error in the output location.
  */
 
+// TODO ADD delete functionality
+
+void deleteFile(char* filename) {
+	
+}
+
+char* create_outputFile(char* input) {
+	const char outputFile[] = "copyOf_";
+	char *result = malloc(strlen(input) + strlen(outputFile) + 1);
+	strcpy(result, outputFile);
+	strcat(result, input);
+	return result;
+}
+
 
 void writeToFile(char* input, char* output) {
 		FILE *source = fopen(input, "r");
@@ -29,12 +43,14 @@ void writeToFile(char* input, char* output) {
 }
 
 
-char* create_outputFile(char* input) {
-	const char outputFile[] = "copyOf_";
-	char *result = malloc(strlen(input) + strlen(outputFile) + 1);
-	strcpy(result, outputFile);
-	strcat(result, input);
-	return result;
+int runArgumentChar(char* inputfile, char modifier) {
+	switch (modifier) {
+	case 'd':
+		deleteFile(inputfile);
+		break;
+	default:
+		return -1;
+	}
 }
 
 
@@ -45,7 +61,21 @@ int main(int argc, char *argv[]) {
 		writeToFile(argv[1], outputFile);
 		break;
 	case 3:	
+		if (argv[2][0] == '-') {
+			printf("%s", sendError(5)); // incorrect planement of argument modifier
+		}
 		writeToFile(argv[1], argv[2]);
+		break;
+	case 4:
+		// Proper placement of argument modifiers
+		if (argv[3][0] == '-') {
+			const char argumentChar = argv[3][1];
+			
+
+		}
+		else {
+			printf("%s", sendError(4));
+		}
 		break;
 	default:
 		printf("%s", sendError(1));
