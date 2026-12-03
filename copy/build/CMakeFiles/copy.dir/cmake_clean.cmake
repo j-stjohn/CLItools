@@ -1,5 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/copy.dir/link.d"
+  "CMakeFiles/copy.dir/src/error.c.o"
+  "CMakeFiles/copy.dir/src/error.c.o.d"
   "CMakeFiles/copy.dir/src/main.c.o"
   "CMakeFiles/copy.dir/src/main.c.o.d"
   "copy"

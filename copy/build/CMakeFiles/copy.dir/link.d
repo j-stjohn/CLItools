@@ -3,6 +3,7 @@ copy: \
   /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o \
   CMakeFiles/copy.dir/src/main.c.o \
+  CMakeFiles/copy.dir/src/error.c.o \
   /usr/lib/gcc/x86_64-linux-gnu/14/libgcc.a \
   /usr/lib/gcc/x86_64-linux-gnu/14/libgcc_s.so \
   /usr/lib/gcc/x86_64-linux-gnu/14/libgcc_s.so \
@@ -32,6 +33,8 @@ copy: \
 /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o:
 
 CMakeFiles/copy.dir/src/main.c.o:
+
+CMakeFiles/copy.dir/src/error.c.o:
 
 /usr/lib/gcc/x86_64-linux-gnu/14/libgcc.a:
 
