@@ -1,1 +1,2 @@
-build/ // Ignore build output directory
+# Ignore build output directories
+build/
