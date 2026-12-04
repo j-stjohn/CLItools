@@ -7,6 +7,7 @@ CMakeFiles/copy.dir/src/error.c.o: /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/sr
 
 CMakeFiles/copy.dir/src/main.c.o: /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src/main.c \
   /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/error.h \
+  /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/modifiers.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -67,6 +68,36 @@ CMakeFiles/copy.dir/src/main.c.o: /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src
   /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h \
   /usr/lib/gcc/x86_64-redhat-linux/16/include/stddef.h
 
+CMakeFiles/copy.dir/src/modifiers.c.o: /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src/modifiers.c \
+  /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/error.h \
+  /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/modifiers.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdio.h \
+  /usr/include/sys/cdefs.h \
+  /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h \
+  /usr/lib/gcc/x86_64-redhat-linux/16/include/stddef.h
+
 copy: /lib64/ld-linux-x86-64.so.2 \
   /lib64/libc.so.6 \
   /lib64/libgcc_s.so.1 \
@@ -84,8 +115,11 @@ copy: /lib64/ld-linux-x86-64.so.2 \
   /usr/lib64/libatomic.so.1.2.0 \
   /usr/lib64/libc_nonshared.a \
   CMakeFiles/copy.dir/src/error.c.o \
-  CMakeFiles/copy.dir/src/main.c.o
+  CMakeFiles/copy.dir/src/main.c.o \
+  CMakeFiles/copy.dir/src/modifiers.c.o
 
+
+CMakeFiles/copy.dir/src/modifiers.c.o:
 
 CMakeFiles/copy.dir/src/error.c.o:
 
@@ -114,6 +148,10 @@ CMakeFiles/copy.dir/src/error.c.o:
 /usr/lib/gcc/x86_64-redhat-linux/16/include/stdarg.h:
 
 /usr/include/sys/types.h:
+
+/usr/lib/gcc/x86_64-redhat-linux/16/libatomic.so:
+
+/usr/include/sys/select.h:
 
 /usr/include/bits/types/FILE.h:
 
@@ -145,13 +183,11 @@ CMakeFiles/copy.dir/src/main.c.o:
 
 /usr/include/gnu/stubs-64.h:
 
-/usr/include/bits/types/__fpos_t.h:
-
-/usr/include/bits/wordsize.h:
-
 /usr/include/stdc-predef.h:
 
 /usr/include/bits/pthreadtypes-arch.h:
+
+/usr/include/bits/long-double.h:
 
 /usr/include/bits/timesize.h:
 
@@ -167,6 +203,16 @@ CMakeFiles/copy.dir/src/main.c.o:
 
 /usr/include/strings.h:
 
+/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/modifiers.h:
+
+/usr/include/bits/pthreadtypes.h:
+
+/usr/include/bits/types/once_flag.h:
+
+/usr/lib/gcc/x86_64-redhat-linux/16/libgcc.a:
+
+/usr/include/bits/floatn.h:
+
 /usr/include/bits/endianness.h:
 
 /usr/include/bits/types/__FILE.h:
@@ -177,15 +223,9 @@ CMakeFiles/copy.dir/src/main.c.o:
 
 /usr/include/bits/floatn-common.h:
 
-/usr/include/bits/long-double.h:
+/usr/include/bits/types/__fpos_t.h:
 
-/usr/include/bits/pthreadtypes.h:
-
-/usr/include/bits/types/once_flag.h:
-
-/usr/lib/gcc/x86_64-redhat-linux/16/libgcc.a:
-
-/usr/include/bits/floatn.h:
+/usr/include/bits/wordsize.h:
 
 /usr/include/bits/types/__locale_t.h:
 
@@ -215,9 +255,7 @@ CMakeFiles/copy.dir/src/main.c.o:
 
 /usr/include/bits/types/struct_FILE.h:
 
-/usr/lib/gcc/x86_64-redhat-linux/16/libatomic.so:
-
-/usr/include/sys/select.h:
+/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src/modifiers.c:
 
 /usr/include/bits/types/struct_timespec.h:
 

@@ -4,6 +4,7 @@ copy: \
   /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o \
   CMakeFiles/copy.dir/src/main.c.o \
   CMakeFiles/copy.dir/src/error.c.o \
+  CMakeFiles/copy.dir/src/modifiers.c.o \
   /usr/lib/gcc/x86_64-redhat-linux/16/libgcc.a \
   /usr/lib/gcc/x86_64-redhat-linux/16/libgcc_s_asneeded.so \
   /usr/lib/gcc/x86_64-redhat-linux/16/libgcc_s_asneeded.so \
@@ -48,6 +49,8 @@ copy: \
 CMakeFiles/copy.dir/src/main.c.o:
 
 CMakeFiles/copy.dir/src/error.c.o:
+
+CMakeFiles/copy.dir/src/modifiers.c.o:
 
 /usr/lib/gcc/x86_64-redhat-linux/16/libgcc.a:
 

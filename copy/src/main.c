@@ -2,19 +2,9 @@
 #include <stdlib.h>
 #include <string.h>
 #include "error.h"
-
-
-/* Error Types
- * 1. FUNC_ERROR: There is an incorrect amount of arguments used.
- * 2. NAME_ERROR: This means there is a naming error in a requested file - LEVEL MAJOR: Process cannot function without proper naming.
- * 3. OUTPUT_ERROR: This means there is an error in the output location.
- */
+#include "modifiers.h"
 
 // TODO ADD delete functionality
-
-void deleteFile(char* filename) {
-	
-}
 
 char* create_outputFile(char* input) {
 	const char outputFile[] = "copyOf_";
@@ -50,41 +40,53 @@ void writeToFile(char* input, char* output) {
 		fclose(destination);
 }
 
-
-int runArgumentChar(char* inputfile, char modifier) {
-	switch (modifier) {
-	case 'd':
-		deleteFile(inputfile);
-		break;
-	default:
-		return -1;
-	}
-}
-
-
 int main(int argc, char *argv[]) {
 	switch (argc) {
 	case 2:
-		char* outputFile = create_outputFile(argv[1]);
-		writeToFile(argv[1], outputFile);
-		break;
-	case 3:	
-		if (argv[2][0] == '-') {
-			printf("%s", sendError(5)); // incorrect planement of argument modifier
-		}
-		writeToFile(argv[1], argv[2]);
-		break;
-	case 4:
-		// Proper placement of argument modifiers
-		if (argv[3][0] == '-') {
-			const char argumentChar = argv[3][1];
-			
-
+		if (argv[1][0] != '-') {
+			char* outputFile = create_outputFile(argv[1]);
+			writeToFile(argv[1], outputFile);
 		}
 		else {
-			printf("%s", sendError(4));
+			printf("%s", sendError(3));
 		}
 		break;
+	case 3:
+		if (argv[1][0] == '-' && strlen(argv[1]) == 2) {
+			if (argv[2][0] == '-') {
+				printf("%s", sendError(5)); // Cannot have two sets of arguments like that
+				break;
+			}
+			char modiferChar = argv[1][1];
+			runArgumentChar(argv[2], modiferChar);
+			char* outputFile = create_outputFile(argv[2]);
+			writeToFile(argv[2], outputFile);
+		}
+		else if (argv[1][0] == '-' && strlen(argv[1]) != 2) {
+			printf("%s", sendError(4)); // Cannot start name with '-' as that can be a modifier for many other commands
+		}
+		else {
+			writeToFile(argv[1], argv[2]);
+		}
+		break;
+	case 4:
+		if (argv[1][0] != '-') {
+			printf("%s", sendError(6)); // too many arguments
+			}
+		else {
+			if (strlen(argv[1]) == 2 && argv[2][0] != '-' && argv[3][0] != '-') {
+			char modiferChar = argv[1][1];
+			runArgumentChar(argv[2], modiferChar);
+			writeToFile(argv[2],argv[3]);
+			}
+			else if (argv[2][0] == '-' || argv[3][0] == '-') {
+				printf("%s",sendError(5));
+			}
+			else {
+				printf("%s",sendError(4));	
+			}
+		}
+		break;			
 	default:
 		printf("%s", sendError(1));
 	}

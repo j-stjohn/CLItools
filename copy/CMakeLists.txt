@@ -6,6 +6,7 @@ target_sources(copy
 	PRIVATE
 	src/main.c
 	src/error.c
+	src/modifiers.c
 
 	PUBLIC
 	FILE_SET HEADERS
@@ -13,6 +14,7 @@ target_sources(copy
 		includes
 	FILES
 		includes/error.h
+		includes/modifiers.h
 )
 
 install(TARGETS copy RUNTIME DESTINATION bin)

@@ -222,6 +222,30 @@ src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/copy.dir/build.make CMakeFiles/copy.dir/src/main.c.s
 .PHONY : src/main.c.s
 
+src/modifiers.o: src/modifiers.c.o
+.PHONY : src/modifiers.o
+
+# target to build an object file
+src/modifiers.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/copy.dir/build.make CMakeFiles/copy.dir/src/modifiers.c.o
+.PHONY : src/modifiers.c.o
+
+src/modifiers.i: src/modifiers.c.i
+.PHONY : src/modifiers.i
+
+# target to preprocess a source file
+src/modifiers.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/copy.dir/build.make CMakeFiles/copy.dir/src/modifiers.c.i
+.PHONY : src/modifiers.c.i
+
+src/modifiers.s: src/modifiers.c.s
+.PHONY : src/modifiers.s
+
+# target to generate assembly for a file
+src/modifiers.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/copy.dir/build.make CMakeFiles/copy.dir/src/modifiers.c.s
+.PHONY : src/modifiers.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -241,6 +265,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/modifiers.o"
+	@echo "... src/modifiers.i"
+	@echo "... src/modifiers.s"
 .PHONY : help
 
 

@@ -34,4 +34,5 @@ CMakeFiles/copy.dir/src/main.c.o: \
  /usr/include/bits/types/once_flag.h /usr/include/bits/stdlib-float.h \
  /usr/include/string.h /usr/include/bits/types/locale_t.h \
  /usr/include/bits/types/__locale_t.h /usr/include/strings.h \
- /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/error.h
+ /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/error.h \
+ /home/jacobsj/.ghproj/ACTIVE/CLItools/copy/includes/modifiers.h

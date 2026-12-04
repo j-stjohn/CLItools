@@ -4,6 +4,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/copy.dir/src/error.c.o.d"
   "CMakeFiles/copy.dir/src/main.c.o"
   "CMakeFiles/copy.dir/src/main.c.o.d"
+  "CMakeFiles/copy.dir/src/modifiers.c.o"
+  "CMakeFiles/copy.dir/src/modifiers.c.o.d"
   "copy"
   "copy.pdb"
 )

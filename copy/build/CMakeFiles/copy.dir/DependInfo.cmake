@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src/error.c" "CMakeFiles/copy.dir/src/error.c.o" "gcc" "CMakeFiles/copy.dir/src/error.c.o.d"
   "/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src/main.c" "CMakeFiles/copy.dir/src/main.c.o" "gcc" "CMakeFiles/copy.dir/src/main.c.o.d"
+  "/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/src/modifiers.c" "CMakeFiles/copy.dir/src/modifiers.c.o" "gcc" "CMakeFiles/copy.dir/src/modifiers.c.o.d"
   "" "copy" "gcc" "CMakeFiles/copy.dir/link.d"
   )
 
