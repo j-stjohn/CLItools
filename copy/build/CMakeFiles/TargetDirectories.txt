@@ -1,7 +1,0 @@
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/copy.dir
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/edit_cache.dir
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/rebuild_cache.dir
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/list_install_components.dir
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/install.dir
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/install/local.dir
-/home/jacobsj/.ghproj/ACTIVE/CLItools/copy/build/CMakeFiles/install/strip.dir
