@@ -38,8 +38,9 @@ int main(int argc, char* argv[]) {
 		case 2:
 			if (isModifier(argv[1])) {
 				printf("%s", helpPrompt(argv[1][1]));
-				}
-			printf("%s", createFile(argv[1]));
+			} else {
+				printf("%s", createFile(argv[1]));
+			}
 			break;
 		case 3: 
 			// if the first argument is a valid modifier
@@ -52,9 +53,10 @@ int main(int argc, char* argv[]) {
 					printf("%s", createFileWM(argv[2], modifier));
 					// ask for user to place buffer
 					scanf("%d", &bfr);
-					printf("%s", createFileT(create_outputFilename(argv[2]), bfr));
+					printf("%s", createFileT(argv[2], bfr));
+				} else {
+					printf("%s", createFileWM(argv[2], modifier));
 				}
-				printf("%s", createFileWM(argv[2], modifier));
 				break;
 			}
 			printf("%s", sendError(ARG_ERROR_ONE)); //Incorrect argument usage
@@ -62,6 +64,6 @@ int main(int argc, char* argv[]) {
 		default:
 			printf("%s\n%s",sendError(ARG_ERROR_ONE), helpPrompt('h'));
 		}
-	return 1;
+	return 0;
 }
 

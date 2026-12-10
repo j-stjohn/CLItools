@@ -1,13 +1,13 @@
-cmake_minimum_required(VERSION 3.30)
-project(copy)
+cmake_minimum_required(VERSION 3.16)
+project(blf)
 
-add_executable(copy)
-target_sources(copy
+add_executable(blf)
+target_sources(blf
 	PRIVATE
-	src/main.c
-	src/creation.c
-	src/modfhelp.c
-	src/validation.c
+		src/main.c
+		src/creation.c
+		src/modfhelp.c
+		src/validation.c
 
 	PUBLIC
 	FILE_SET HEADERS
@@ -19,4 +19,6 @@ target_sources(copy
 		includes/validation.h
 )
 
-install(TARGETS copy RUNTIME DESTINATION bin)
+target_include_directories(blf PRIVATE includes)
+
+install(TARGETS blf RUNTIME DESTINATION bin)
