@@ -31,14 +31,19 @@
  * */
 
 int main(int argc, char* argv[]) {
+	// Check argument count
 	switch (argc) {
 		case 1:
+			// if only 1 argument, help is shown
 			printf("%s", helpPrompt('h'));
 			break;
 		case 2:
+			// if the argument is a modifier, display help for that argument
 			if (isModifier(argv[1])) {
 				printf("%s", helpPrompt(argv[1][1]));
-			} else {
+			}
+			// create a default file
+			else {
 				printf("%s", createFile(argv[1]));
 			}
 			break;
@@ -47,6 +52,7 @@ int main(int argc, char* argv[]) {
 			if (isModifier(argv[1]) && isModChar(argv[1][1])) {
 				// set the modifier variable
 				char modifier = argv[1][1];
+				// if the modifier is 't'
 				if (modifier == 't') {
 					// initialize buffer
 					int bfr = 0;
@@ -54,7 +60,9 @@ int main(int argc, char* argv[]) {
 					// ask for user to place buffer
 					scanf("%d", &bfr);
 					printf("%s", createFileT(argv[2], bfr));
-				} else {
+				} 
+				// if the modifier is not '-t'
+				else {
 					printf("%s", createFileWM(argv[2], modifier));
 				}
 				break;

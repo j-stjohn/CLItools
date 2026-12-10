@@ -9,20 +9,20 @@
 /* Remove an extension from a mutable filename, ignoring leading-dot hidden names. */
 void strip_ext(char *fname)
 {
-    char *end;
+	char *end;
+	// if fname cannot be used
+	if (!fname) {
+		return;
+	}
 
-    if (!fname) {
-        return;
-    }
+	end = fname + strlen(fname);
+	while (end > fname && *end != '.') {
+		--end;
+	}
 
-    end = fname + strlen(fname);
-    while (end > fname && *end != '.') {
-        --end;
-    }
-
-    if (end > fname) {
-        *end = '\0';
-    }
+	if (end > fname) {
+		*end = '\0';
+	}
 }
 
 const char* returnFiletype(char* filename) {
@@ -136,6 +136,15 @@ char* addNumber(char* number) {
 		memcpy(formatted, result, (size_t)digits + 1);
 		return formatted;
 	}
+}
+
+char* numCreateFile(char* filename) {
+	FILE *ptr = fopen(filename, "w");
+	if (!ptr) {
+		free(filename);
+		return sendError(2);
+	}
+	fclose(ptr);
 }
 
 /* Build a numbered copy name, incrementing the last digit run or adding 01. */
@@ -293,8 +302,9 @@ char* createFileWM(char* filename, char modifier) {
 			break;
 		case 'n':
 			filename = numberFilename(filename);
-			message = createFile(filename);
-			break;
+			if (numCreateFile(filename) == NULL) {
+				message = "\n";
+			} break;
 		case 't':
 			message = "Enter the template character count: ";
 			break;

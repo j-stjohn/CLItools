@@ -1,2 +1,5 @@
 # Ignore build output directories
 build/
+
+# Ignore test files
+/test*
